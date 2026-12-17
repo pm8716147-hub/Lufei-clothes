@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tudoholic Premium – Online Shopping in Nepal</title>
+<meta name="description" content="Clothes, shoes, bags, beauty and home items delivered across Nepal. Cash on delivery, free shipping, 3-day returns.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#10292d; --ink2:#2f4a4e; --mist:#f4f6f5; --paper:#fff; --line:#dfe6e4;
+  --crimson:#b3123f; --crimson-d:#8d0e31; --marigold:#f2b134; --lake:#1f6f78;
+  --r-lg:22px; --r-md:12px; --r-pill:999px;
+  --display:'Bricolage Grotesque','Segoe UI',system-ui,sans-serif;
+  --body:'Hanken Grotesk','Segoe UI',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);color:var(--ink);background:var(--mist);line-height:1.55;-webkit-font-smoothing:antialiased}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+:focus-visible{outline:3px solid var(--marigold);outline-offset:2px}
+.wrap{width:min(1240px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--display);line-height:1.08;letter-spacing:-.02em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 26px;border-radius:var(--r-pill);font-weight:600;transition:background .2s,transform .2s}
+.btn-red{background:var(--crimson);color:#fff}.btn-red:hover{background:var(--crimson-d)}
+.btn-ghost{border:1.5px solid var(--ink);}.btn-ghost:hover{background:var(--ink);color:#fff}
+.btn:active{transform:scale(.98)}
+
+/* top bar */
+.top{background:var(--ink);color:#e9f1ef;font-size:.84rem}
+.top .wrap{display:flex;gap:28px;justify-content:center;padding:9px 0;overflow-x:auto;white-space:nowrap}
+.top b{color:var(--marigold);font-weight:600}
+
+/* header */
+header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:22px;padding:14px 0}
+.logo{font-family:var(--display);font-weight:800;font-size:1.6rem;letter-spacing:-.04em;display:flex;align-items:center;gap:8px}
+.logo i{width:12px;height:12px;border-radius:50%;background:var(--crimson);box-shadow:14px 0 0 var(--marigold)}
+.logo span{margin-left:14px}
+.search{flex:1;position:relative;max-width:560px}
+.search input{width:100%;padding:13px 20px 13px 46px;border-radius:var(--r-pill);border:1.5px solid var(--line);background:var(--mist);font:inherit;transition:border .2s,background .2s}
+.search input:focus{outline:0;border-color:var(--lake);background:#fff}
+.search svg{position:absolute;left:16px;top:50%;translate:0 -50%;width:20px;color:var(--ink2)}
+.tools{display:flex;gap:6px;margin-left:auto;align-items:center}
+.icon-btn{position:relative;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;transition:background .2s}
+.icon-btn:hover{background:var(--mist)}
+.icon-btn svg{width:22px}
+.badge{position:absolute;top:3px;right:2px;min-width:18px;height:18px;padding:0 5px;border-radius:var(--r-pill);background:var(--crimson);color:#fff;font-size:.7rem;font-weight:600;display:grid;place-items:center}
+.badge:empty{display:none}
+.lang{border:1.5px solid var(--line);border-radius:var(--r-pill);padding:7px 14px;font-size:.88rem;font-weight:500}
+nav.cats{border-top:1px solid var(--line)}
+nav.cats .wrap{display:flex;gap:6px;overflow-x:auto;padding:8px 0;scrollbar-width:none}
+nav.cats a{padding:8px 16px;border-radius:var(--r-pill);font-size:.94rem;font-weight:500;white-space:nowrap;color:var(--ink2)}
+nav.cats a:hover{background:var(--mist);color:var(--ink)}
+nav.cats a.deal{color:var(--crimson);font-weight:600}
+
+/* hero */
+.hero{padding:44px 0 28px}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:22px}
+.hero-main{background:var(--ink);color:#fff;border-radius:32px;padding:56px;position:relative;overflow:hidden;min-height:520px;display:flex;flex-direction:column;justify-content:center}
+.hero-main::before{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,var(--lake),transparent 70%);opacity:.7}
+.hero-main::after{content:"";position:absolute;right:50px;bottom:-60px;width:200px;height:200px;border-radius:50%;border:34px solid var(--marigold);opacity:.16}
+.hero-main>*{position:relative;z-index:1}
+.hero-main h1{font-size:clamp(2.3rem,5vw,4.1rem);font-weight:800;max-width:11ch}
+.hero-main p{margin:18px 0 28px;color:#bdd0cd;max-width:44ch;font-size:1.08rem}
+.picker-label{font-weight:600;margin-bottom:12px;color:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{padding:11px 20px;border-radius:var(--r-pill);border:1.5px solid rgba(255,255,255,.28);color:#fff;font-weight:500;transition:all .2s}
+.chip:hover{border-color:var(--marigold)}
+.chip[aria-pressed=true]{background:var(--marigold);border-color:var(--marigold);color:var(--ink);font-weight:600}
+.hero-side{display:grid;grid-template-rows:1.25fr 1fr;gap:22px}
+.tile{border-radius:32px;padding:32px;display:flex;flex-direction:column;justify-content:flex-end;position:relative;overflow:hidden;transition:transform .35s}
+.tile:hover{transform:translateY(-4px)}
+.tile h3{font-size:1.9rem}
+.tile small{font-size:.95rem;opacity:.85}
+.tile .go{margin-top:12px;font-weight:600;display:inline-flex;gap:6px}
+.t-trad{background:linear-gradient(150deg,var(--crimson),#6d0a28);color:#fff}
+.t-trad::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(135deg,rgba(242,177,52,.14) 0 2px,transparent 2px 22px)}
+.t-trad>*{position:relative}
+.t-trad .tag{align-self:flex-start;background:var(--marigold);color:var(--ink);padding:5px 12px;border-radius:var(--r-pill);font-size:.8rem;font-weight:600;margin-bottom:auto}
+.t-new{background:#e1ece9}
+
+/* trust */
+.trust{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:8px 0 12px}
+.trust div{background:#fff;border-radius:var(--r-md);padding:18px 20px;display:flex;gap:14px;align-items:center;font-weight:600;font-size:.95rem}
+.trust svg{width:28px;flex:none;color:var(--lake)}
+.trust span{display:block;font-weight:400;color:var(--ink2);font-size:.85rem}
+
+section{padding:64px 0 8px}
+.head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:28px;flex-wrap:wrap}
+.head h2{font-size:clamp(1.8rem,3.4vw,2.6rem);font-weight:700}
+.head p{color:var(--ink2);margin-top:6px}
+.link{font-weight:600;color:var(--crimson);border-bottom:2px solid currentColor}
+
+/* categories */
+.cat-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+.cat{background:#fff;border-radius:var(--r-lg);padding:22px 16px;text-align:center;transition:transform .25s,box-shadow .25s}
+.cat:hover{transform:translateY(-5px);box-shadow:0 18px 36px -18px rgba(16,41,45,.35)}
+.cat .ci{width:72px;height:72px;margin:0 auto 14px;border-radius:50%;display:grid;place-items:center;font-family:var(--display);font-size:1.7rem;font-weight:800;color:#fff}
+.cat b{font-size:.96rem;font-weight:600}
+
+/* price bands */
+.bands{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.band{background:#fff;border-radius:var(--r-lg);padding:26px 22px;border:1.5px solid transparent;transition:border .2s}
+.band:hover{border-color:var(--crimson)}
+.band small{color:var(--ink2)}
+.band strong{display:block;font-family:var(--display);font-size:2rem;font-weight:800;margin:2px 0 8px}
+.band em{font-style:normal;font-weight:600;color:var(--crimson);font-size:.92rem}
+
+/* products */
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.card{background:#fff;border-radius:var(--r-lg);overflow:hidden;display:flex;flex-direction:column;transition:box-shadow .25s}
+.card:hover{box-shadow:0 22px 40px -22px rgba(16,41,45,.4)}
+.ph{position:relative;aspect-ratio:4/5;display:grid;place-items:center;overflow:hidden}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ph .mono{font-family:var(--display);font-weight:800;font-size:5rem;color:rgba(255,255,255,.9);letter-spacing:-.05em}
+.off{position:absolute;left:12px;top:12px;background:var(--crimson);color:#fff;font-size:.78rem;font-weight:600;padding:4px 10px;border-radius:var(--r-pill)}
+.wish{position:absolute;right:10px;top:10px;width:38px;height:38px;border-radius:50%;background:#fff;display:grid;place-items:center;transition:transform .2s}
+.wish:hover{transform:scale(1.1)}
+.wish svg{width:19px}
+.wish[aria-pressed=true]{color:var(--crimson)}.wish[aria-pressed=true] path{fill:currentColor}
+.info{padding:16px 18px 20px;display:flex;flex-direction:column;gap:6px;flex:1}
+.info small{color:var(--ink2)}
+.info h3{font-family:var(--body);font-size:1rem;font-weight:600;letter-spacing:0;line-height:1.35}
+.price{margin-top:auto;display:flex;align-items:baseline;gap:8px;padding-top:6px}
+.price b{font-family:var(--display);font-size:1.3rem}
+.price s{color:#7b8e8c;font-size:.9rem}
+.add{margin-top:12px;padding:12px;border-radius:var(--r-pill);background:var(--ink);color:#fff;font-weight:600;transition:background .2s}
+.add:hover{background:var(--crimson)}
+.empty{grid-column:1/-1;background:#fff;border-radius:var(--r-lg);padding:48px;text-align:center;color:var(--ink2)}
+
+/* reviews */
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.rev{background:#fff;border-radius:var(--r-lg);padding:28px}
+.stars{color:var(--marigold);letter-spacing:2px;margin-bottom:12px}
+.rev p{margin-bottom:20px}
+.who{display:flex;align-items:center;gap:12px;font-weight:600;font-size:.95rem}
+.who i{width:40px;height:40px;border-radius:50%;background:var(--lake);color:#fff;display:grid;place-items:center;font-style:normal}
+
+/* promo */
+.promo{margin-top:64px;background:var(--lake);color:#fff;border-radius:32px;padding:56px;display:flex;justify-content:space-between;gap:28px;align-items:center;flex-wrap:wrap}
+.promo h2{font-size:clamp(1.8rem,3.4vw,2.7rem);max-width:16ch}
+.promo p{color:#cfe6e3;margin-top:10px}
+.sub{display:flex;gap:10px;flex-wrap:wrap}
+.sub input{padding:14px 22px;border-radius:var(--r-pill);border:0;min-width:260px;font:inherit}
+
+footer{margin-top:72px;background:var(--ink);color:#bdd0cd;padding:56px 0 28px}
+.fgrid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:32px}
+footer h4{color:#fff;margin-bottom:14px;font-family:var(--display);font-size:1.05rem}
+footer a{display:block;padding:4px 0}footer a:hover{color:#fff}
+footer .logo{color:#fff;margin-bottom:14px}
+.copy{border-top:1px solid rgba(255,255,255,.14);margin-top:36px;padding-top:20px;font-size:.88rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+
+/* drawer */
+.scrim{position:fixed;inset:0;background:rgba(16,41,45,.5);opacity:0;pointer-events:none;transition:opacity .3s;z-index:40}
+.scrim.on{opacity:1;pointer-events:auto}
+.drawer{position:fixed;right:0;top:0;bottom:0;width:min(440px,100%);background:#fff;z-index:50;transform:translateX(100%);transition:transform .4s cubic-bezier(.2,.8,.2,1);display:flex;flex-direction:column;padding-bottom:env(safe-area-inset-bottom)}
+.drawer.on{transform:none}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:20px 24px;border-bottom:1px solid var(--line)}
+.dh h3{font-size:1.4rem}
+.db{flex:1;overflow-y:auto;padding:12px 24px}
+.ship{padding:14px 24px;background:var(--mist);font-size:.9rem}
+.meter{height:6px;border-radius:6px;background:var(--line);margin-top:8px;overflow:hidden}
+.meter i{display:block;height:100%;background:var(--lake);width:0;transition:width .4s}
+.line{display:grid;grid-template-columns:64px 1fr auto;gap:14px;padding:16px 0;border-bottom:1px solid var(--line);align-items:center}
+.line .th{width:64px;height:76px;border-radius:10px;display:grid;place-items:center;color:#fff;font-family:var(--display);font-weight:800;font-size:1.6rem}
+.line h4{font-size:.92rem;font-weight:600;line-height:1.3}
+.qty{display:inline-flex;align-items:center;border:1.5px solid var(--line);border-radius:var(--r-pill);margin-top:8px}
+.qty button{width:30px;height:30px;font-size:1.1rem}
+.qty span{min-width:24px;text-align:center;font-weight:600;font-size:.9rem}
+.rm{color:var(--ink2);font-size:.82rem;text-decoration:underline}
+.df{padding:20px 24px;border-top:1px solid var(--line)}
+.tot{display:flex;justify-content:space-between;font-weight:600;font-size:1.15rem;margin-bottom:6px}
+.df p{font-size:.86rem;color:var(--ink2);margin-bottom:14px}
+.df .btn{width:100%}
+.form{display:grid;gap:10px}
+.form input{padding:13px 16px;border-radius:var(--r-md);border:1.5px solid var(--line);font:inherit}
+.form input:focus{outline:0;border-color:var(--lake)}
+.none{text-align:center;padding:60px 10px;color:var(--ink2)}
+.toast{position:fixed;left:50%;bottom:28px;translate:-50% 30px;background:var(--ink);color:#fff;padding:13px 24px;border-radius:var(--r-pill);opacity:0;pointer-events:none;transition:all .3s;z-index:60;font-weight:500}
+.toast.on{opacity:1;translate:-50% 0}
+
+@media(max-width:1080px){.hero-grid{grid-template-columns:1fr}.hero-side{grid-template-columns:1fr 1fr;grid-template-rows:none;min-height:260px}.cat-grid{grid-template-columns:repeat(3,1fr)}.bands{grid-template-columns:repeat(3,1fr)}.grid{grid-template-columns:repeat(3,1fr)}.trust{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:720px){.search{display:none}.grid{grid-template-columns:repeat(2,1fr);gap:12px}.reviews,.fgrid{grid-template-columns:1fr}.hero-main{padding:32px 24px;min-height:0}.hero-side{grid-template-columns:1fr}.bands{grid-template-columns:repeat(2,1fr)}.cat-grid{grid-template-columns:repeat(2,1fr)}.promo{padding:32px 24px}.info{padding:12px 12px 16px}.ph .mono{font-size:3.4rem}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<div class="top"><div class="wrap"><span><b>A decade of trust</b> since 2016</span><span>10% off your first purchase</span><span>Free shipping · Cash on delivery · 3-day returns</span></div></div>
+
+<header>
+  <div class="wrap bar">
+    <a href="#" class="logo" aria-label="Tudoholic home"><i></i><span>Tudoholic</span></a>
+    <label class="search">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="q" type="search" placeholder="Search sneakers, kurtha, watches…" data-i18n-ph="search" autocomplete="off">
+    </label>
+    <div class="tools">
+      <button class="lang" id="lang" aria-label="Change language">नेपाली</button>
+      <button class="icon-btn" id="wishBtn" aria-label="Wishlist"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 21s-8-5.2-8-11a4.6 4.6 0 0 1 8-3 4.6 4.6 0 0 1 8 3c0 5.800-8 11-8 11Z"/></svg><span class="badge" id="wc"></span></button>
+      <button class="icon-btn" id="cartBtn" aria-label="Open cart"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h12l-1 13H7L6 7Z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg><span class="badge" id="cc"></span></button>
+    </div>
+  </div>
+  <nav class="cats" aria-label="Categories"><div class="wrap">
+    <a href="#shop" data-cat="all" data-i18n="foryou">For you</a>
+    <a href="#shop" data-cat="Womens">Women</a><a href="#shop" data-cat="Mens">Men</a><a href="#shop" data-cat="Beauty">Beauty</a><a href="#shop" data-cat="Home">Home</a><a href="#shop" data-cat="Kids">Kids</a><a href="#shop" data-cat="Gadgets">Gadgets</a>
+    <a href="#shop" class="deal" data-cat="deals" data-i18n="deals">Deals</a>
+  </div></nav>
+</header>
+
+<main>
+<div class="wrap hero">
+  <div class="hero-grid">
+    <div class="hero-main">
+      <h1 data-i18n="h1">Everything you need, at your door in Nepal.</h1>
+      <p data-i18n="sub">Fashion, beauty, home and gadgets from trusted suppliers, quality checked in Kathmandu and paid for on delivery.</p>
+      <div class="picker-label" data-i18n="budget">What is your budget?</div>
+      <div class="chips" id="chips"></div>
+    </div>
+    <div class="hero-side">
+      <a href="#shop" class="tile t-trad" data-cat="Traditional"><span class="tag">New category</span><h3>Traditional clothing</h3><small>Kurtha, daura suruwal and ceremonial wear for every occasion.</small><span class="go">Shop now</span></a>
+      <a href="#shop" class="tile t-new" data-cat="all"><h3>Fresh finds</h3><small>Latest arrivals added this week.</small><span class="go">Shop new</span></a>
+    </div>
+  </div>
+  <div class="trust" style="margin-top:22px">
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="1.6"/><circle cx="17" cy="18" r="1.6"/></svg><p>Free shipping<span>Across Nepal</span></p></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/></svg><p>Cash on delivery<span>Pay at your doorstep</span></p></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4 4 10-10"/><circle cx="12" cy="12" r="9"/></svg><p>Quality checked<span>Before it ships</span></p></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 1 0 3-6.200M4 4v4h4"/></svg><p>3-day returns<span>Simple and fair</span></p></div>
+  </div>
+</div>
+
+<div class="wrap"><section style="padding-top:40px">
+  <div class="head"><div><h2>Shop by category</h2><p>Thirteen departments, one checkout.</p></div></div>
+  <div class="cat-grid" id="cats"></div>
+</section></div>
+
+<div class="wrap"><section>
+  <div class="head"><div><h2>Shop by price</h2><p>Quality products that respect your budget.</p></div></div>
+  <div class="bands" id="bands"></div>
+</section></div>
+
+<div class="wrap"><section id="shop">
+  <div class="head"><div><h2 id="shopTitle">Featured picks</h2><p id="shopSub">Hand-picked for you this week.</p></div><a href="#" class="link" id="reset">Show everything</a></div>
+  <div class="grid" id="grid"></div>
+</section></div>
+
+<div class="wrap"><section>
+  <div class="head"><div><h2>What our customers say</h2><p>Real reviews from shoppers across Nepal.</p></div></div>
+  <div class="reviews">
+    <div class="rev"><div class="stars">★★★★★</div><p>Ekdam ramro chha, malai dherai man pareu. Quality ni very good ra delivery pani time ma aayo.</p><div class="who"><i>S</i>Somikla Mukarung</div></div>
+    <div class="rev"><div class="stars">★★★★★</div><p>Bag ko quality ramro raicha, design simple ra stylish. Daily use ko lagi suitable, price anusar ramrai.</p><div class="who"><i>B</i>Bijay Magar</div></div>
+    <div class="rev"><div class="stars">★★★★☆</div><p>Good quality material and very comfortable to use. I am satisfied with the product and the service.</p><div class="who"><i>S</i>Santosh Kumar Ray</div></div>
+  </div>
+</section></div>
+
+<div class="wrap"><div class="promo">
+  <div><h2>10% off your first order</h2><p>Join our list for new arrivals and weekly deals.</p></div>
+  <form class="sub" id="sub"><input type="email" required placeholder="Your email address" aria-label="Email address"><button class="btn btn-red">Get my 10% off</button></form>
+</div></div>
+</main>
+
+<footer><div class="wrap">
+  <div class="fgrid">
+    <div><a href="#" class="logo"><i></i><span>Tudoholic</span></a><p>Kalimati, Ward 13, Kathmandu, Nepal<br>info@tudoholic.com</p></div>
+    <div><h4>Company</h4><a href="#">About us</a><a href="#">Contact us</a><a href="#">Careers</a></div>
+    <div><h4>Help</h4><a href="#">FAQ</a><a href="#">Refund policy</a><a href="#">Shipping policy</a></div>
+    <div><h4>Legal</h4><a href="#">Terms of use</a><a href="#">Privacy policy</a><h4 style="margin-top:14px">Payment</h4><p>Cash on delivery. No cards needed.</p></div>
+  </div>
+  <div class="copy"><span>© 2026 Tudoholic. All rights reserved.</span><span>Instagram · Facebook · TikTok · LinkedIn</span></div>
+</div></footer>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-label="Cart" aria-hidden="true">
+  <div class="dh"><h3 id="dTitle">Your cart</h3><button class="icon-btn" id="close" aria-label="Close">✕</button></div>
+  <div class="ship" id="ship"></div>
+  <div class="db" id="items"></div>
+  <div class="df" id="foot"></div>
+</aside>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+/* ---------- DATA ----------
+   Add your own product photos by filling the "img" field with an image URL. */
+const P=[
+ {id:1,n:"Men's UV Protection Sports Sunglasses for Cycling & Driving",c:"Gadgets",p:1099,o:1599,h:200,t:["Mens"]},
+ {id:2,n:"Women's European-Style Loose Split Hem Sweater Set",c:"Womens",p:3799,o:4299,h:340},
+ {id:3,n:"115-in-1 Precision Screwdriver Repair Tool Kit",c:"Gadgets",p:1599,o:2099,h:215},
+ {id:4,n:"Lightweight Spine-Support School Backpack, Grades 1–6",c:"Kids",p:3799,o:4299,h:28},
+ {id:5,n:"Phantom Shield Anti-Drop Phone Case for Vivo V70 FE",c:"Gadgets",p:1399,o:1899,h:262},
+ {id:6,n:"Starfish and Shell Pearl Charm Beach Anklet",c:"Womens",p:1799,o:2299,h:176},
+ {id:7,n:"Men's Korean Style Lapel Cardigan Sweater",c:"Mens",p:3499,o:3999,h:190},
+ {id:8,n:"Sleeveless Floral Maxi Dress, A-Line Cut",c:"Womens",p:2999,o:3499,h:322},
+ {id:9,n:"Girls Mesh Princess Dress for Birthday Parties",c:"Kids",p:1999,o:2499,h:300},
+ {id:10,n:"Hand-Embroidered Cotton Kurtha, Festive Edition",c:"Traditional",p:2499,o:2999,h:350,t:["Mens"]},
+ {id:11,n:"Hydrating Vitamin C Glow Serum, 30 ml",c:"Beauty",p:899,o:1199,h:35},
+ {id:12,n:"Ceramic Aroma Diffuser with Warm Light",c:"Home",p:1299,o:1699,h:158},
+ {id:13,n:"Daura Suruwal Set, Dhaka Topi Included",c:"Traditional",p:4999,o:5799,h:352},
+ {id:14,n:"Soft Leather Crossbody Bag for Women",c:"Womens",p:2299,o:2799,h:18}
+];
+const CATS=[["Kurtha",350,"Traditional"],["Men's fashion",190,"Mens"],["Women's fashion",330,"Womens"],["Beauty & care",35,"Beauty"],["Home & living",158,"Home"],["Kids & baby",28,"Kids"],["Footwear",18,"Mens"],["Gadgets",215,"Gadgets"],["Jewelry",176,"Womens"],["Bags & luggage",200,"Womens"],["Fitness",160,"Mens"],["Toys & games",270,"Kids"]];
+const BUDGETS=[499,999,1499,1999,2599];
+const T={en:{h1:"Everything you need, at your door in Nepal.",sub:"Fashion, beauty, home and gadgets from trusted suppliers, quality checked in Kathmandu and paid for on delivery.",budget:"What is your budget?",search:"Search sneakers, kurtha, watches…",foryou:"For you",deals:"Deals",lang:"नेपाली"},
+        ne:{h1:"तपाईंलाई चाहिने सबै कुरा, घरमै।",sub:"विश्वसनीय आपूर्तिकर्ताबाट फेसन, ब्युटी, घरायसी सामान र ग्याजेट। काठमाडौँमा गुणस्तर जाँच, डेलिभरीमा भुक्तानी।",budget:"तपाईंको बजेट कति हो?",search:"स्नीकर्स, कुर्था, घडी खोज्नुहोस्…",foryou:"तपाईंका लागि",deals:"अफर",lang:"English"}};
+
+/* ---------- STATE ---------- */
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const S={cat:"all",budget:null,q:"",cart:{},wish:new Set(),lang:"en",stage:"cart"};
+const fmt=n=>"NPR "+n.toLocaleString("en-IN");
+const col=h=>`linear-gradient(150deg,hsl(${h} 42% 38%),hsl(${(h+40)%360} 48% 22%))`;
+const FREE=3000;
+
+function filtered(){
+  return P.filter(x=>{
+    if(S.cat==="deals"&&(x.o-x.p)/x.o<.2)return false;
+    if(!["all","deals"].includes(S.cat)&&x.c!==S.cat&&!(x.t||[]).includes(S.cat))return false;
+    if(S.budget&&x.p>S.budget)return false;
+    if(S.q&&!x.n.toLowerCase().includes(S.q.toLowerCase()))return false;
+    return true;
+  });
+}
+function card(x){
+  const off=Math.round((x.o-x.p)/x.o*100);
+  const art=x.img?`<img src="${x.img}" alt="${x.n}" loading="lazy">`:`<span class="mono">${x.n[0]}</span>`;
+  return `<article class="card"><div class="ph" style="background:${col(x.h)}">${art}<span class="off">${off}% off</span>
+  <button class="wish" data-w="${x.id}" aria-pressed="${S.wish.has(x.id)}" aria-label="Save to wishlist"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 21s-8-5.200-8-11a4.600 4.600 0 0 1 8-3 4.600 4.600 0 0 1 8 3c0 5.800-8 11-8 11Z"/></svg></button></div>
+  <div class="info"><small>${x.c==="Traditional"?"Traditional":x.c}</small><h3>${x.n}</h3><div class="price"><b>${fmt(x.p)}</b><s>${fmt(x.o)}</s></div><button class="add" data-a="${x.id}">Add to cart</button></div></article>`;
+}
+function render(){
+  const list=filtered();
+  $("#grid").innerHTML=list.length?list.map(card).join(""):`<div class="empty"><b>No products match yet.</b><br>Try a higher budget or clear the search.</div>`;
+  const names={all:"Featured picks",deals:"Deals worth grabbing"};
+  $("#shopTitle").textContent=(names[S.cat]||(S.cat==="Traditional"?"Traditional clothing":S.cat))+(S.budget?` under NPR ${S.budget}`:"");
+  $("#shopSub").textContent=`${list.length} product${list.length===1?"":"s"} found`;
+  $$("#chips .chip").forEach(c=>c.setAttribute("aria-pressed",+c.dataset.b===S.budget));
+  $("#wc").textContent=S.wish.size||"";
+}
+function cartCount(){return Object.values(S.cart).reduce((a,b)=>a+b,0)}
+function total(){return Object.entries(S.cart).reduce((a,[id,q])=>a+P.find(p=>p.id==id).p*q,0)}
+function renderCart(){
+  $("#cc").textContent=cartCount()||"";
+  const ids=Object.keys(S.cart), t=total();
+  const left=FREE-t;
+  $("#ship").innerHTML=(left>0?`Add <b>${fmt(left)}</b> more for free delivery`:`<b>Your order ships free.</b>`)+`<div class="meter"><i style="width:${Math.min(100,t/FREE*100)}%"></i></div>`;
+  if(S.stage==="done"){
+    $("#dTitle").textContent="Order placed";
+    $("#items").innerHTML=`<div class="none"><h3 style="margin-bottom:10px;color:var(--ink)">Thank you.</h3>We will call you to confirm your order. Pay in cash when it arrives.</div>`;
+    $("#foot").innerHTML=`<button class="btn btn-ghost" id="cont">Continue shopping</button>`;return;
+  }
+  $("#dTitle").textContent=S.stage==="form"?"Delivery details":"Your cart";
+  if(!ids.length){
+    $("#items").innerHTML=`<div class="none"><h3 style="margin-bottom:8px;color:var(--ink)">Your cart is waiting</h3>Discover something worth adding.</div>`;
+    $("#foot").innerHTML=`<button class="btn btn-red" id="cont">Continue shopping</button>`;return;
+  }
+  if(S.stage==="form"){
+    $("#items").innerHTML=`<form class="form" id="order" style="padding-top:12px"><input required placeholder="Full name" aria-label="Full name"><input required type="tel" placeholder="Phone number" aria-label="Phone number"><input required placeholder="District" aria-label="District"><input required placeholder="Municipality / city" aria-label="City"><input required placeholder="Area / tole and landmark" aria-label="Area"></form>`;
+    $("#foot").innerHTML=`<div class="tot"><span>Pay on delivery</span><span>${fmt(t)}</span></div><button class="btn btn-red" id="place">Place order</button>`;return;
+  }
+  $("#items").innerHTML=ids.map(id=>{const x=P.find(p=>p.id==id),q=S.cart[id];
+    return `<div class="line"><div class="th" style="background:${col(x.h)}">${x.n[0]}</div><div><h4>${x.n}</h4><div class="qty"><button data-m="${id}" aria-label="Less">−</button><span>${q}</span><button data-p="${id}" aria-label="More">+</button></div></div><div style="text-align:right"><b>${fmt(x.p*q)}</b><br><button class="rm" data-r="${id}">Remove</button></div></div>`}).join("");
+  $("#foot").innerHTML=`<div class="tot"><span>Subtotal</span><span>${fmt(t)}</span></div><p>Cash on delivery. Returns accepted within 3 days.</p><button class="btn btn-red" id="checkout">Checkout</button>`;
+}
+function toast(m){const e=$("#toast");e.textContent=m;e.classList.add("on");clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove("on"),2200)}
+function drawer(on){$("#drawer").classList.toggle("on",on);$("#scrim").classList.toggle("on",on);$("#drawer").setAttribute("aria-hidden",!on);if(on)renderCart()}
+function setLang(l){S.lang=l;document.documentElement.lang=l;$$("[data-i18n]").forEach(e=>e.textContent=T[l][e.dataset.i18n]);$$("[data-i18n-ph]").forEach(e=>e.placeholder=T[l][e.dataset.i18nPh]);$("#lang").textContent=T[l].lang}
+
+/* ---------- BUILD STATIC PARTS ---------- */
+$("#chips").innerHTML=BUDGETS.map(b=>`<button class="chip" data-b="${b}" aria-pressed="false">Under ${b}</button>`).join("");
+$("#cats").innerHTML=CATS.map(([n,h,c])=>`<a href="#shop" class="cat" data-cat="${c}"><div class="ci" style="background:${col(h)}">${n[0]}</div><b>${n}</b></a>`).join("");
+$("#bands").innerHTML=[499,999,1499,1999,2599].map(b=>`<a href="#shop" class="band" data-b="${b}"><small>Under</small><strong>NPR ${b}</strong><em>${b===999?"Recommended · ":""}Shop now</em></a>`).join("");
+
+/* ---------- EVENTS ---------- */
+document.addEventListener("click",e=>{
+  const t=e.target.closest("[data-cat],[data-b],[data-a],[data-w],[data-m],[data-p],[data-r],#cont,#checkout,#place,#cartBtn,#wishBtn,#close,#scrim,#reset,#lang");
+  if(!t)return;
+  if(t.dataset.cat){S.cat=t.dataset.cat;S.budget=null;render()}
+  else if(t.dataset.b){S.budget=S.budget===+t.dataset.b&&t.classList.contains("chip")?null:+t.dataset.b;if(t.classList.contains("band")){S.cat="all"}render();if(t.classList.contains("chip"))$("#shop").scrollIntoView({behavior:"smooth"})}
+  else if(t.dataset.a){const id=t.dataset.a;S.cart[id]=(S.cart[id]||0)+1;renderCart();toast("Added to your cart")}
+  else if(t.dataset.w){const id=+t.dataset.w;S.wish.has(id)?S.wish.delete(id):S.wish.add(id);t.setAttribute("aria-pressed",S.wish.has(id));$("#wc").textContent=S.wish.size||"";toast(S.wish.has(id)?"Saved to wishlist":"Removed from wishlist")}
+  else if(t.dataset.p){S.cart[t.dataset.p]++;renderCart()}
+  else if(t.dataset.m){if(--S.cart[t.dataset.m]<1)delete S.cart[t.dataset.m];renderCart()}
+  else if(t.dataset.r){delete S.cart[t.dataset.r];renderCart()}
+  else if(t.id==="cartBtn"){S.stage="cart";drawer(true)}
+  else if(t.id==="wishBtn"){S.cat="all";S.budget=null;S.q="";const w=P.filter(x=>S.wish.has(x.id));$("#grid").innerHTML=w.length?w.map(card).join(""):`<div class="empty"><b>Your wishlist is empty.</b><br>Tap the heart on any product to save it.</div>`;$("#shopTitle").textContent="Your wishlist";$("#shopSub").textContent=`${w.length} saved`;$("#shop").scrollIntoView({behavior:"smooth"})}
+  else if(t.id==="close"||t.id==="scrim")drawer(false);
+  else if(t.id==="cont"){S.stage="cart";drawer(false);if(S.stage==="done")S.cart={}}
+  else if(t.id==="checkout"){S.stage="form";renderCart()}
+  else if(t.id==="place"){const f=$("#order");if(f.reportValidity()){S.cart={};S.stage="done";renderCart()}}
+  else if(t.id==="reset"){e.preventDefault();S.cat="all";S.budget=null;S.q="";$("#q").value="";render()}
+  else if(t.id==="lang")setLang(S.lang==="en"?"ne":"en");
+});
+$("#q").addEventListener("input",e=>{S.q=e.target.value.trim();render()});
+$("#sub").addEventListener("submit",e=>{e.preventDefault();e.target.reset();toast("Welcome. Your 10% code is on its way.")});
+document.addEventListener("keydown",e=>{if(e.key==="Escape")drawer(false)});
+
+render();renderCart();
+</script>
+</body>
+</html>
